@@ -1,8 +1,8 @@
 {
-  "name": "Netflix Email Checker API",
+  "name": "Netflix Checker API",
   "brand": "eKYC Pro",
   "repository": "ekycpro/netflix-email-checker-api",
-  "description": "Synchronous netflix checks using one valid email address.",
+  "description": "eKYC Pro Netflix Checker accepts one phone number or email address. The examples use email.",
   "official_site": "https://ekycpro.com",
   "landing_page": "https://ekycpro.com/tools/netflix",
   "canonical_docs": "https://docs.ekycpro.com/netflix-number-checker",
@@ -25,8 +25,8 @@
   "products": [
     {
       "type": "netflix",
-      "name": "Netflix Email Checker",
-      "inputKind": "email",
+      "name": "Netflix Checker",
+      "inputKind": "phone_or_email",
       "min_inputs": 1,
       "max_inputs": 1,
       "docs_url": "https://docs.ekycpro.com/netflix-number-checker",
@@ -43,5 +43,5 @@
   "pricing_url": "https://ekycpro.com/pricing",
   "maintainer": "eKYC Pro",
   "license": "MIT",
-  "last_reviewed": "2026-08-18"
+  "last_reviewed": "2026-12-14"
 }

@@ -1,6 +1,6 @@
 openapi: 3.0.3
 info:
-  title: Netflix Email Checker API
+  title: Netflix Checker API
   version: 1.0.0
   description: Synchronous eKYC Pro single-identifier checks. Use the service_type listed in product.json.
   contact:
@@ -33,10 +33,10 @@ paths:
                   enum: [netflix]
                 identifier:
                   type: string
-                  description: one valid email address, according to service_type.
+                  description: one E.164 phone number or email address, according to service_type.
       responses:
         '200':
-          description: Determined result, or an unbilled undetermined result with success=false
+          description: Determined result, or an unbilled undetermined result with success=false and error=NOT_FOUND
           content:
             application/json:
               schema: { $ref: '#/components/schemas/CheckEnvelope' }
@@ -65,7 +65,7 @@ components:
         balance: { type: number, format: double }
     CheckEnvelope:
       type: object
-      required: [success, pricingStrategy, transactionId]
+      required: [success]
       properties:
         success: { type: boolean }
         data: { $ref: '#/components/schemas/CheckResult' }
